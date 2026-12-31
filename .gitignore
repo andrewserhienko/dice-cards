@@ -1,0 +1,16 @@
+# Залежності та результати збирання
+node_modules/
+dist/
+
+# Секрети
+.env
+
+# Журнали
+*.log
+
+# Службові файли систем і редакторів
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
