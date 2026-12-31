@@ -1,0 +1,172 @@
+/* Стилі Dice & Cards поверх Bootstrap 5. Підключаються після variables.css */
+
+/* 1. Змінні Bootstrap за дизайн-специфікацією */
+:root {
+    --bs-body-bg: var(--color-bg);
+    --bs-body-color: var(--color-text);
+    --bs-body-font-family: var(--font-body);
+    --bs-border-color: var(--color-border);
+    --bs-border-radius: var(--radius-card);
+    --bs-primary: var(--color-accent);
+    --bs-primary-rgb: 200, 62, 43;
+    --bs-secondary-rgb: 85, 94, 104;
+    --bs-link-color: var(--color-accent);
+    --bs-link-color-rgb: 200, 62, 43;
+    --bs-link-hover-color: var(--color-accent-hover);
+    --bs-link-hover-color-rgb: 168, 46, 30;
+}
+
+/* 2. Типографіка */
+h1, h2, h3,
+.navbar-brand,
+.week-game-title,
+.footer-brand {
+    font-family: var(--font-title);
+    font-weight: 700;
+}
+
+.hero-eyebrow,
+.product-category {
+    color: var(--color-accent);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+}
+
+.week-game-title {
+    color: var(--color-text);
+    font-size: var(--font-size-h3);
+}
+
+/* 3. Шапка */
+.site-header {
+    background-color: var(--color-text);
+}
+
+.site-header .nav-link {
+    --bs-navbar-color: rgba(255, 255, 255, 0.8);
+}
+
+.site-header .nav-link.active {
+    box-shadow: inset 0 -2px 0 var(--color-accent);
+}
+
+.skip-link {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1100;
+    padding: 8px 16px;
+    background-color: var(--color-surface);
+}
+
+/* 4. Кнопки */
+.btn-primary {
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-border-color: var(--color-accent);
+    --bs-btn-hover-bg: var(--color-accent-hover);
+    --bs-btn-hover-border-color: var(--color-accent-hover);
+    --bs-btn-active-bg: var(--color-accent-hover);
+    --bs-btn-active-border-color: var(--color-accent-hover);
+    --bs-btn-focus-shadow-rgb: 200, 62, 43;
+    font-weight: 600;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: var(--color-text);
+    --bs-btn-border-color: var(--color-muted);
+    --bs-btn-hover-bg: var(--color-badge-bg);
+    --bs-btn-hover-color: var(--color-text);
+    --bs-btn-hover-border-color: var(--color-muted);
+    --bs-btn-active-bg: var(--color-border);
+    --bs-btn-active-color: var(--color-text);
+    font-weight: 600;
+}
+
+/* 5. Картки товарів */
+.card {
+    --bs-card-bg: var(--color-surface);
+}
+
+.card-img-top {
+    height: auto;
+}
+
+.product .card,
+.week-game {
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.product .card:hover,
+.week-game:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(31, 36, 33, 0.12) !important;
+}
+
+.product-price {
+    color: var(--color-accent);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* 6. Форми, пошук і розклад */
+.form-control,
+.form-select {
+    --bs-border-color: #8A9099;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 4px rgba(200, 62, 43, 0.25);
+}
+
+.form-check-input:checked {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.form-message {
+    font-weight: 600;
+}
+
+.catalog-search {
+    max-width: 420px;
+}
+
+.schedule dt {
+    font-weight: 600;
+}
+
+.schedule dd {
+    margin-bottom: var(--space-sm);
+    color: var(--color-muted);
+}
+
+/* 7. Підвал */
+.site-footer {
+    background-color: var(--color-text);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-brand {
+    color: #FFFFFF;
+    font-size: var(--font-size-lead);
+}
+
+.footer-copy {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: var(--font-size-small);
+}
+
+/* 8. Зменшений рух за налаштуванням системи */
+@media (prefers-reduced-motion: reduce) {
+    .product .card,
+    .week-game {
+        transition: none;
+    }
+
+    .product .card:hover,
+    .week-game:hover {
+        transform: none;
+    }
+}
