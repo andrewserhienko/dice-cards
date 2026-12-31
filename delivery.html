@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dice &amp; Cards</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link visually-hidden-focusable" href="#content">Перейти до вмісту</a>
+
+    <header class="site-header navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="img/logo.svg" alt="" width="32" height="32">
+                Dice &amp; Cards
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Відкрити меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse" id="main-menu" aria-label="Головна навігація">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="delivery.html">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="order.html">Замовлення</a></li>
+                        <li class="nav-item"><a class="nav-link" href="club.html">Клуб</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="page-head py-5 border-bottom">
+            <div class="container">
+                <h1 class="mb-2">Доставка й оплата</h1>
+                <p class="lead text-secondary mb-0 col-lg-8 ps-0">Замовлення, оформлені до 18:00, відправляємо того самого дня.</p>
+            </div>
+        </section>
+
+        <section class="py-5 border-bottom">
+            <div class="container">
+                <h2 class="mb-4">Способи доставки</h2>
+                <div class="table-responsive shadow-sm rounded-3">
+                    <table class="table table-hover align-middle mb-0">
+                        <caption class="px-3">Терміни та вартість доставки по Україні</caption>
+                        <thead class="table-light">
+                            <tr>
+                                <th scope="col">Спосіб</th>
+                                <th scope="col">Термін</th>
+                                <th scope="col">Вартість</th>
+                                <th scope="col">Безкоштовно</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Нова Пошта, відділення</th>
+                                <td>1–2 дні</td>
+                                <td>від 80 грн</td>
+                                <td>від 2&nbsp;000 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Нова Пошта, поштомат</th>
+                                <td>1–2 дні</td>
+                                <td>від 70 грн</td>
+                                <td>від 2&nbsp;000 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Кур’єр по Києву</th>
+                                <td>У день замовлення</td>
+                                <td>150 грн</td>
+                                <td>від 3&nbsp;000 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Самовивіз із клубу</th>
+                                <td>Того самого дня після 12:00</td>
+                                <td>Безкоштовно</td>
+                                <td>Будь-яка сума</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-md-6">
+                        <h2 class="h3">Оплата</h2>
+                        <p>Сплатити можна карткою після підтвердження замовлення, під час отримання у відділенні або готівкою в клубі.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="h3">Пакування</h2>
+                        <p>Коробку загортаємо в пухирчасту плівку й вкладаємо в жорсткий короб, щоб кути не пошкодилися в дорозі.</p>
+                    </div>
+                </div>
+                <a class="btn btn-primary rounded-pill px-4 mt-3" href="order.html">Оформити замовлення</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <p class="footer-brand mb-1">Dice &amp; Cards</p>
+                    <p class="mb-0">Магазин та клуб настільних ігор</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-1">м. Київ, вул. Ігрова, 12</p>
+                    <p class="mb-0">Щодня з 12:00 до 22:00</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-0">Навчальний проєкт. Магазин вигаданий, замовлення не обробляються.</p>
+                </div>
+            </div>
+            <p class="footer-copy mb-0 mt-4 pt-3">© 2026 Сергієнко Андрій, ПІ-252</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
