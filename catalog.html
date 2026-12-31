@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dice &amp; Cards</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link visually-hidden-focusable" href="#content">Перейти до вмісту</a>
+
+    <header class="site-header navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="img/logo.svg" alt="" width="32" height="32">
+                Dice &amp; Cards
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Відкрити меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse" id="main-menu" aria-label="Головна навігація">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="order.html">Замовлення</a></li>
+                        <li class="nav-item"><a class="nav-link" href="club.html">Клуб</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="page-head py-5 border-bottom">
+            <div class="container">
+                <h1 class="mb-2">Каталог</h1>
+                <p class="lead text-secondary mb-0 col-lg-8 ps-0">П’ять ігор та набір кубиків. Обери товар, і форма замовлення відкриється вже із заповненим полем.</p>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="catalog-group">
+                    <h2 class="mb-4" id="games">Настільні ігри</h2>
+                    <div class="row g-4 mb-5">
+                        <div class="col-12 col-md-6 col-lg-4 product" data-title="дюна: імперіум">
+                            <article class="card h-100 shadow-sm">
+                                <img src="img/dune-imperium.jpg" class="card-img-top" alt="Обкладинка товару «Дюна: Імперіум»" width="400" height="260">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="product-category mb-1">Стратегія</p>
+                                    <h3 class="card-title h4 mb-2">Дюна: Імперіум</h3>
+                                    <p class="text-secondary small mb-2">1–4 гравці · 60–120 хв · від 14 років</p>
+                                    <p class="card-text mb-3">Боріться за контроль над прянощами Арракіса та укладайте союзи з Бене Ґессеріт, Фріменами й Космічною Гільдією.</p>
+                                    <div class="mt-auto pt-3 border-top">
+                                        <p class="product-price mb-3">2&nbsp;450&nbsp;грн</p>
+                                        <a href="order.html?item=dune" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Дюна: Імперіум</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product" data-title="дюна: повстання">
+                            <article class="card h-100 shadow-sm">
+                                <img src="img/dune-uprising.jpg" class="card-img-top" alt="Обкладинка товару «Дюна: Повстання»" width="400" height="260">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="product-category mb-1">Стратегія</p>
+                                    <h3 class="card-title h4 mb-2">Дюна: Повстання</h3>
+                                    <p class="text-secondary small mb-2">1–4 гравці · 60–120 хв · від 14 років</p>
+                                    <p class="card-text mb-3">Самостійне продовження серії з новими лідерами, шпигунами та піщаними червами, яких можна залучити до битви.</p>
+                                    <div class="mt-auto pt-3 border-top">
+                                        <p class="product-price mb-3">2&nbsp;650&nbsp;грн</p>
+                                        <a href="order.html?item=dune-uprising" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Дюна: Повстання</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product" data-title="крила (wingspan)">
+                            <article class="card h-100 shadow-sm">
+                                <img src="img/wingspan.jpg" class="card-img-top" alt="Обкладинка товару «Крила (Wingspan)»" width="400" height="260">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="product-category mb-1">Сімейна</p>
+                                    <h3 class="card-title h4 mb-2">Крила (Wingspan)</h3>
+                                    <p class="text-secondary small mb-2">1–5 гравців · 40–70 хв · від 10 років</p>
+                                    <p class="card-text mb-3">Залучайте птахів до свого заповідника та будуйте комбінації дій. Лауреат премії Kennerspiel des Jahres 2019.</p>
+                                    <div class="mt-auto pt-3 border-top">
+                                        <p class="product-price mb-3">1&nbsp;980&nbsp;грн</p>
+                                        <a href="order.html?item=wingspan" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Крила (Wingspan)</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product" data-title="тераформування марса">
+                            <article class="card h-100 shadow-sm">
+                                <img src="img/terraforming-mars.jpg" class="card-img-top" alt="Обкладинка товару «Тераформування Марса»" width="400" height="260">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="product-category mb-1">Економічна стратегія</p>
+                                    <h3 class="card-title h4 mb-2">Тераформування Марса</h3>
+                                    <p class="text-secondary small mb-2">1–5 гравців · 90–150 хв · від 12 років</p>
+                                    <p class="card-text mb-3">Очольте корпорацію майбутнього: піднімайте температуру, створюйте океани та насичуйте атмосферу киснем.</p>
+                                    <div class="mt-auto pt-3 border-top">
+                                        <p class="product-price mb-3">2&nbsp;390&nbsp;грн</p>
+                                        <a href="order.html?item=mars" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Тераформування Марса</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product" data-title="каркасон (carcassonne)">
+                            <article class="card h-100 shadow-sm">
+                                <img src="img/carcassonne.jpg" class="card-img-top" alt="Обкладинка товару «Каркасон (Carcassonne)»" width="400" height="260">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="product-category mb-1">Сімейна</p>
+                                    <h3 class="card-title h4 mb-2">Каркасон (Carcassonne)</h3>
+                                    <p class="text-secondary small mb-2">2–5 гравців · 35 хв · від 7 років</p>
+                                    <p class="card-text mb-3">Викладайте тайли, будуйте міста, прокладайте дороги та розставляйте підданих на середньовічних землях.</p>
+                                    <div class="mt-auto pt-3 border-top">
+                                        <p class="product-price mb-3">1&nbsp;150&nbsp;грн</p>
+                                        <a href="order.html?item=carcassonne" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Каркасон (Carcassonne)</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <div class="catalog-group">
+                    <h2 class="mb-4" id="accessories">Аксесуари</h2>
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-lg-4 product" data-title="металеві кубики dragon eye d20">
+                            <article class="card h-100 shadow-sm">
+                                <img src="img/dice-dragon-eye.jpg" class="card-img-top" alt="Обкладинка товару «Металеві кубики Dragon Eye D20»" width="400" height="260">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="product-category mb-1">Аксесуар</p>
+                                    <h3 class="card-title h4 mb-2">Металеві кубики Dragon Eye D20</h3>
+                                    <p class="text-secondary small mb-2">7 кубиків: d4, d6, d8, d10, d12, d20, d%</p>
+                                    <p class="card-text mb-3">Набір для настільних рольових ігор із рельєфним візерунком драконячого ока, у металевому кейсі.</p>
+                                    <div class="mt-auto pt-3 border-top">
+                                        <p class="product-price mb-3">890&nbsp;грн</p>
+                                        <a href="order.html?item=dice" class="btn btn-primary rounded-pill w-100">Замовити набір<span class="visually-hidden">: Металеві кубики Dragon Eye D20</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <p class="footer-brand mb-1">Dice &amp; Cards</p>
+                    <p class="mb-0">Магазин та клуб настільних ігор</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-1">м. Київ, вул. Ігрова, 12</p>
+                    <p class="mb-0">Щодня з 12:00 до 22:00</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-0">Навчальний проєкт. Магазин вигаданий, замовлення не обробляються.</p>
+                </div>
+            </div>
+            <p class="footer-copy mb-0 mt-4 pt-3">© 2026 Сергієнко Андрій, ПІ-252</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
