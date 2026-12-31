@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dice &amp; Cards</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link visually-hidden-focusable" href="#content">Перейти до вмісту</a>
+
+    <header class="site-header navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="img/logo.svg" alt="" width="32" height="32">
+                Dice &amp; Cards
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Відкрити меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse" id="main-menu" aria-label="Головна навігація">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="order.html">Замовлення</a></li>
+                        <li class="nav-item"><a class="nav-link" href="club.html">Клуб</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="hero py-5 border-bottom">
+            <div class="container py-lg-4">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-7">
+                        <p class="hero-eyebrow mb-2">Магазин та клуб настільних ігор у Києві</p>
+                        <h1 class="display-5 mb-3">Твій портал у світ настільних пригод</h1>
+                        <p class="lead text-secondary mb-4">Українські локалізації, стратегії та сімейні ігри, колекційні кубики d20. До кожної коробки додаємо комплект протекторів для карток.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a class="btn btn-primary btn-lg rounded-pill px-4" href="catalog.html">Обрати гру</a>
+                            <a class="btn btn-outline-secondary btn-lg rounded-pill px-4" href="club.html#pick">Підібрати з майстром</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <a class="week-game card shadow-sm text-decoration-none" href="order.html?item=dune">
+                            <img src="img/dune-imperium.jpg" class="card-img-top" alt="Обкладинка гри «Дюна: Імперіум»" width="400" height="260">
+                            <span class="card-body d-block">
+                                <span class="product-category d-block">Гра тижня</span>
+                                <span class="week-game-title d-block">Дюна: Імперіум</span>
+                                <span class="text-secondary d-block">Стратегія для 1–4 гравців, від 60 хвилин</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 border-bottom" id="hits">
+            <div class="container">
+                <h2 class="mb-2">Хіти продажу</h2>
+                <p class="text-secondary mb-4">Три товари, які замовляють найчастіше.</p>
+                <div class="row g-4 mb-4">
+                    <div class="col-12 col-md-6 col-lg-4 product" data-title="дюна: імперіум">
+                        <article class="card h-100 shadow-sm">
+                            <img src="img/dune-imperium.jpg" class="card-img-top" alt="Обкладинка товару «Дюна: Імперіум»" width="400" height="260">
+                            <div class="card-body d-flex flex-column">
+                                <p class="product-category mb-1">Стратегія</p>
+                                <h3 class="card-title h4 mb-2">Дюна: Імперіум</h3>
+                                <p class="text-secondary small mb-2">1–4 гравці · 60–120 хв · від 14 років</p>
+                                <p class="card-text mb-3">Боріться за контроль над прянощами Арракіса та укладайте союзи з Бене Ґессеріт, Фріменами й Космічною Гільдією.</p>
+                                <div class="mt-auto pt-3 border-top">
+                                    <p class="product-price mb-3">2&nbsp;450&nbsp;грн</p>
+                                    <a href="order.html?item=dune" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Дюна: Імперіум</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 product" data-title="крила (wingspan)">
+                        <article class="card h-100 shadow-sm">
+                            <img src="img/wingspan.jpg" class="card-img-top" alt="Обкладинка товару «Крила (Wingspan)»" width="400" height="260">
+                            <div class="card-body d-flex flex-column">
+                                <p class="product-category mb-1">Сімейна</p>
+                                <h3 class="card-title h4 mb-2">Крила (Wingspan)</h3>
+                                <p class="text-secondary small mb-2">1–5 гравців · 40–70 хв · від 10 років</p>
+                                <p class="card-text mb-3">Залучайте птахів до свого заповідника та будуйте комбінації дій. Лауреат премії Kennerspiel des Jahres 2019.</p>
+                                <div class="mt-auto pt-3 border-top">
+                                    <p class="product-price mb-3">1&nbsp;980&nbsp;грн</p>
+                                    <a href="order.html?item=wingspan" class="btn btn-primary rounded-pill w-100">Замовити гру<span class="visually-hidden">: Крила (Wingspan)</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 product" data-title="металеві кубики dragon eye d20">
+                        <article class="card h-100 shadow-sm">
+                            <img src="img/dice-dragon-eye.jpg" class="card-img-top" alt="Обкладинка товару «Металеві кубики Dragon Eye D20»" width="400" height="260">
+                            <div class="card-body d-flex flex-column">
+                                <p class="product-category mb-1">Аксесуар</p>
+                                <h3 class="card-title h4 mb-2">Металеві кубики Dragon Eye D20</h3>
+                                <p class="text-secondary small mb-2">7 кубиків: d4, d6, d8, d10, d12, d20, d%</p>
+                                <p class="card-text mb-3">Набір для настільних рольових ігор із рельєфним візерунком драконячого ока, у металевому кейсі.</p>
+                                <div class="mt-auto pt-3 border-top">
+                                    <p class="product-price mb-3">890&nbsp;грн</p>
+                                    <a href="order.html?item=dice" class="btn btn-primary rounded-pill w-100">Замовити набір<span class="visually-hidden">: Металеві кубики Dragon Eye D20</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <a class="btn btn-outline-secondary rounded-pill px-4" href="catalog.html">Переглянути весь каталог</a>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <h2 class="mb-4">Чому обирають Dice &amp; Cards</h2>
+                <ul class="row g-4 list-unstyled mb-0">
+                    <li class="col-md-4">
+                        <h3 class="h5">Відправка в день замовлення</h3>
+                        <p class="text-secondary mb-2">Замовлення, оформлені до 18:00, вирушають того самого дня.</p>
+                        <a href="delivery.html">Умови доставки</a>
+                    </li>
+                    <li class="col-md-4">
+                        <h3 class="h5">Протектори в подарунок</h3>
+                        <p class="text-secondary mb-2">Комплект захисних протекторів для карток додаємо до кожної коробки з грою.</p>
+                        <a href="catalog.html">Перейти до ігор</a>
+                    </li>
+                    <li class="col-md-4">
+                        <h3 class="h5">Власний клуб та ігротека</h3>
+                        <p class="text-secondary mb-2">Гру можна спробувати в клубі ще до покупки. Відкриті ігротеки проходять щосуботи.</p>
+                        <a href="club.html">Розклад клубу</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <p class="footer-brand mb-1">Dice &amp; Cards</p>
+                    <p class="mb-0">Магазин та клуб настільних ігор</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-1">м. Київ, вул. Ігрова, 12</p>
+                    <p class="mb-0">Щодня з 12:00 до 22:00</p>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-0">Навчальний проєкт. Магазин вигаданий, замовлення не обробляються.</p>
+                </div>
+            </div>
+            <p class="footer-copy mb-0 mt-4 pt-3">© 2026 Сергієнко Андрій, ПІ-252</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
