@@ -18,6 +18,8 @@
 
 /* 2. Типографіка */
 h1, h2, h3,
+.h3, .h4, .h5,
+.display-5,
 .navbar-brand,
 .week-game-title,
 .footer-brand {
@@ -39,11 +41,8 @@ h1, h2, h3,
 
 /* 3. Шапка */
 .site-header {
-    background-color: var(--color-text);
-}
-
-.site-header .nav-link {
     --bs-navbar-color: rgba(255, 255, 255, 0.8);
+    background-color: var(--color-text);
 }
 
 .site-header .nav-link.active {
@@ -108,7 +107,18 @@ h1, h2, h3,
     font-weight: 700;
 }
 
-/* 6. Форми, пошук і розклад */
+/* 6. Таблиця доставки */
+.table {
+    --bs-table-bg: var(--color-surface);
+    --bs-table-color: var(--color-text);
+    --bs-table-hover-bg: var(--color-bg);
+}
+
+.table thead {
+    --bs-table-bg: var(--color-badge-bg);
+}
+
+/* 7. Форми, пошук і розклад */
 .form-control,
 .form-select {
     --bs-border-color: #8A9099;
@@ -142,7 +152,7 @@ h1, h2, h3,
     color: var(--color-muted);
 }
 
-/* 7. Підвал */
+/* 8. Підвал */
 .site-footer {
     background-color: var(--color-text);
     color: rgba(255, 255, 255, 0.8);
@@ -158,7 +168,7 @@ h1, h2, h3,
     font-size: var(--font-size-small);
 }
 
-/* 8. Зменшений рух за налаштуванням системи */
+/* 9. Зменшений рух за налаштуванням системи */
 @media (prefers-reduced-motion: reduce) {
     .product .card,
     .week-game {
