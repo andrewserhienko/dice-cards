@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andrewserhienko.github.io/dice-cards/sitemap.xml
